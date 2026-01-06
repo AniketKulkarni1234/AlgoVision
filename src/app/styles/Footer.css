@@ -1,0 +1,96 @@
+/* Footer.css */
+
+.footer {
+  background: #1e1e2f;
+  color: #ffffff;
+  padding: 3rem 1.5rem;
+  font-family: Arial, sans-serif;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 2rem;
+}
+
+.footer-logo {
+  font-size: 1.8rem;
+  font-weight: 800;
+  background: linear-gradient(to right, #6a5af9, #4dc3ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.footer-text {
+  margin-top: 0.5rem;
+  color: #cbd5e1;
+  max-width: 300px;
+}
+
+/* Social icons */
+.footer-links li {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: transform 0.25s ease, color 0.25s ease;
+}
+
+.footer-links li:hover {
+  color: #6a5af9;
+  transform: translateX(4px);
+}
+
+/* Footer bottom */
+.footer-bottom {
+  margin-top: 2rem;
+  text-align: center;
+  color: #94a3b8;
+  font-size: 0.9rem;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeUp 1s forwards;
+  animation-delay: 0.3s;
+}
+
+/* Animations */
+@keyframes fadeUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 3rem; /* thoda zyada gap */
+}
+
+.footer-section {
+  flex: 1 1 200px; /* minimum width for each section */
+}
+
+.footer-section h3 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: 1rem; /* spacing between title and links */
+}
+
+.footer-links {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem; /* increased gap for better readability */
+}
+
+.footer-links li {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem; /* space between icon and text */
+  transition: transform 0.25s ease, color 0.25s ease;
+}
+
+.footer-links li:hover {
+  color: #6a5af9;
+  transform: translateX(4px);
+}

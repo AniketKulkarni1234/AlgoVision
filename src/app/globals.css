@@ -1,0 +1,192 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+:root {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #f9f3f3;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+@keyframes fade {
+  0% { opacity: 0; transform: translateY(10px); }
+  50% { opacity: 1; transform: translateY(0); }
+  100% { opacity: 0; transform: translateY(-10px); }
+}
+
+.animate-fade {
+  animation: fade 3s ease-in-out infinite;
+}
+.blinking-cursor {
+  font-weight: 700;
+  font-size: 1.2em;
+  color: #6a5af9;
+  animation: blink 0.7s step-end infinite;
+}
+
+@keyframes blink {
+  0%, 50%, 100% { opacity: 1; }
+  25%, 75% { opacity: 0; }
+}
+.blinking-cursor {
+  font-weight: 700;
+  font-size: 1.2em;
+  color: #6a5af9;
+  animation: blink 0.7s step-end infinite;
+}
+
+@keyframes blink {
+  0%, 50%, 100% { opacity: 1; }
+  25%, 75% { opacity: 0; }
+}
+
+/* Subtitle fade in */
+.fade {
+  opacity: 0;
+  animation: fadeIn 0.5s forwards;
+  animation-delay: 0.1s;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.blinking-cursor {
+  font-weight: 700;
+  font-size: 1.2em;
+  color: #6a5af9;
+  animation: blink 0.7s step-end infinite;
+}
+
+@keyframes blink {
+  0%, 50%, 100% { opacity: 1; }
+  25%, 75% { opacity: 0; }
+}
+
+.fade {
+  opacity: 0;
+  animation: fadeIn 0.5s forwards;
+  animation-delay: 0.1s;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+/* Global container for all pages */
+.page-container {
+  min-height: 100vh;
+  background-color: #0f0f1a; /* dark background */
+  color: #ededed;           /* light text for contrast */
+  padding: 2rem;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.page-container {
+  min-height: 100vh;
+  background-color: #0f0f1a; /* Dark background */
+  color: #ededed;             /* Light text */
+  padding: 2rem;
+  font-family: Arial, Helvetica, sans-serif;
+}
+/* Node Styles */
+.node {
+  width: 22px;
+  height: 22px;
+  border: 1px solid #1f2937; /* dark border */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.3s ease;
+  border-radius: 4px;
+}
+
+.node-default {
+  background-color: #0f0f1a; /* dark default */
+}
+
+.node-start {
+  background-color: #3b82f6; /* blue */
+}
+
+.node-end {
+  background-color: #ef4444; /* red */
+}
+
+.node-wall {
+  background-color: #334155; /* gray */
+}
+
+.node-visited {
+  background-color: #facc15; /* yellow */
+}
+
+.node-current {
+  background-color: #f97316; /* orange */
+}
+
+.node-path {
+  background-color: #22c55e; /* green */
+}
+
+.node {
+  width: 22px;
+  height: 22px;
+  border: 1px solid #1f2937;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.3s ease;
+  border-radius: 4px;
+}
+
+/* Default dark node */
+.node-default {
+  background-color: #0f0f1a !important;
+}
+
+/* Start node - Blue */
+.node-start {
+  background-color: #3b82f6 !important;
+}
+
+/* End node - Red */
+.node-end {
+  background-color: #ef4444 !important;
+}
+
+/* Wall - Gray */
+.node-wall {
+  background-color: #334155 !important;
+}
+
+/* Visited - Yellow */
+.node-visited {
+  background-color: #facc15 !important;
+}
+
+/* Current - Orange */
+.node-current {
+  background-color: #f97316 !important;
+}
+
+/* Path - Green */
+.node-path {
+  background-color: #22c55e !important;
+}
+

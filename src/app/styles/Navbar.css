@@ -1,0 +1,190 @@
+/* NAVBAR STYLES */
+.navbar {
+  width: 100%;
+  padding: 1rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: #1637f4;
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(5, 7, 20, 0.75);
+}
+
+/* LOGO */
+.navbar-logo-text {
+  font-size: 1.4rem;
+  font-weight: 700;
+  background: linear-gradient(to right, #6a5af9, #4dc3ff);
+  -webkit-text-fill-color: transparent;
+  -webkit-background-clip: text;
+}
+
+/* NAV LINKS */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 3rem;
+}
+
+.nav-links a {
+  color: rgba(255, 255, 255, 0.85);
+  text-decoration: none;
+  transition: color 0.25s ease;
+}
+
+/* DROPDOWN WRAPPER */
+.dropdown-wrapper {
+  position: relative;
+  cursor: pointer;
+}
+
+/* DROPDOWN LABEL */
+.dropdown-label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: color 0.25s ease;
+}
+
+/* DROPDOWN ARROW */
+.dropdown-arrow {
+  display: inline-block;
+  transition: transform 0.25s ease;
+}
+
+.dropdown-arrow.rotate {
+  transform: rotate(180deg);
+}
+
+/* DROPDOWN MENU */
+.dropdown-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: #1c1c1e;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  min-width: 180px;
+  box-shadow: 0 4px 25px rgba(55, 26, 26, 0.35);
+  opacity: 0;
+  transform: translateY(-10px);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  pointer-events: none;
+}
+
+.dropdown-wrapper:hover .dropdown-menu,
+.dropdown-menu {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+/* ANIMATION CLASS */
+.animate-dropdown {
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+  }
+}
+/* DROPDOWN MENU */
+.dropdown-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: #1a1f3e;
+  padding: 0.8rem 1rem;
+  border-radius: 8px;
+  min-width: 180px;
+  max-width: 220px; /* prevent too wide */
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 4px 25px rgba(0, 0, 0, 0.35);
+  z-index: 100;
+
+  /* Animation */
+  opacity: 0;
+  transform: translateY(-10px);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  pointer-events: none;
+}
+
+/* Show dropdown */
+.dropdown-wrapper:hover .dropdown-menu,
+.dropdown-wrapper .dropdown-menu-active {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+/* Adjust for right edge */
+.dropdown-right {
+  right: 0;
+  left: auto;
+  text-align: left;
+}
+/* LINK INSIDE DROPDOWN */
+.dropdown-menu a {
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 0.95rem;
+  text-decoration: none;
+  font-weight: 600; /* <- yaha bold set kiya */
+  transition: 0.25s ease;
+}
+
+.dropdown-menu a:hover {
+  color: #6a5af9;
+  transform: translateX(4px);
+  font-weight: 700; /* hover me thoda aur bold */
+}
+/* TOP-LEVEL NAV LINKS (Home, Basics, Pathfinding, etc.) */
+.nav-links > a,
+.dropdown-label {
+  font-weight: 700; /* Bold for top-level options */
+  color: rgba(255, 255, 255, 0.95);
+  transition: color 0.25s ease, transform 0.25s ease;
+}
+
+.nav-links > a:hover,
+.dropdown-label:hover {
+  color: #6a5af9;
+  transform: translateY(-2px); /* subtle hover effect */
+}
+
+/* DROPDOWN LINKS */
+.dropdown-menu a {
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 0.95rem;
+  text-decoration: none;
+  font-weight: 600; /* Semi-bold */
+  transition: color 0.25s ease, transform 0.25s ease;
+}
+
+.dropdown-menu a:hover {
+  color: #6a5af9;
+  transform: translateX(4px); /* hover slide effect */
+  font-weight: 700; /* make it fully bold on hover */
+}
+/* LOGO TEXT */
+.navbar-logo-text {
+  font-size: 1.6rem;
+  font-weight: 900; /* bold */
+  background: linear-gradient(90deg, #6a5af9, #4dc3ff, #ff6ec7);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 0 0 10px rgba(106, 90, 249, 0.7);
+  transition: transform 0.3s ease;
+}
+
+.navbar-logo-text:hover {
+  transform: scale(1.05); /* slight zoom on hover */
+}
+
